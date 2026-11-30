@@ -51,7 +51,12 @@ ninja.data = [{
           section: "News",},{id: "news-started-tum-data-innovation-lab-project-in-collaboration-with-dlr",
           title: 'Started TUM Data Innovation Lab Project in collaboration with DLR.',
           description: "",
-          section: "News",},{id: "projects-deep-learning-framework-in-c",
+          section: "News",},{id: "projects-vision-language-models-for-vegetation-analysis",
+          title: 'Vision–Language Models for Vegetation Analysis',
+          description: "TUM Data Innovation Lab project with DLR on adapting instruction-tuned vision–language models to vegetation analysis in aerial imagery",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/10_vlm_vegetation/";
+            },},{id: "projects-deep-learning-framework-in-c",
           title: 'Deep Learning Framework in C++',
           description: "PyTorch-inspired deep learning framework implemented from scratch using standard C++",
           section: "Projects",handler: () => {
