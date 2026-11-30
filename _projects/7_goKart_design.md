@@ -4,7 +4,7 @@ title: FMAE-FKDC 2021
 description: Go-Kart Design Challenge
 technologies: SolidWorks | Ansys Workbench | Design | Simulation | Team Management | Presentation
 img: assets/img/GoKart.jpg
-importance: 2
+importance: 3
 category: Academic
 giscus_comments: false
 ---
