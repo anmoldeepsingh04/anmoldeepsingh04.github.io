@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started Student Researcher position at the TUM School of Engineering and Design.
+Started Research Assistant position at the TUM School of Engineering and Design.
