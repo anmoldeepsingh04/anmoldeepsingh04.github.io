@@ -91,6 +91,11 @@ ninja.data = [{
           description: "Research Software for Steel Microstructure Analysis",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_steel_microstructure/";
+            },},{id: "projects-transolver-transformer-solver-for-pdes",
+          title: 'Transolver: Transformer Solver for PDEs',
+          description: "Seminar presentation on Transolver, a fast Transformer-based neural PDE solver for general geometries (ICML 2024)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_transolver/";
             },},{
         id: 'social-email',
         title: 'email',
