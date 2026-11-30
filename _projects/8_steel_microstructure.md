@@ -4,7 +4,7 @@ title: Steel Microstructure Analysis and Machine Learning
 description: Research Software for Steel Microstructure Analysis
 technologies: Python | Machine Learning | Computer Vision | Streamlit | Scientific Computing | Data Analysis
 img: assets/img/steel_microstructure.png
-importance: 1
+importance: 2
 category: Professional
 giscus_comments: false
 ---
